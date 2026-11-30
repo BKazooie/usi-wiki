@@ -214,6 +214,10 @@
     &.shard-tier-14 {
         --color: #ffc500;
     }
+	
+	&.shard-tier-15 {
+        --color: #376b37;
+    }
 
     &.synth-tier-1 {
         --color: #FFF;
@@ -287,8 +291,12 @@
         --color: #632587;
     }
 
-     &.synth-tier-19 {
+    &.synth-tier-19 {
         --color: #CCCCFF;
+    }
+	
+	&.synth-tier-20 {
+        --color: #549c5d;
     }
 
     &.module {
