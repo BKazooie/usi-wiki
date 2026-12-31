@@ -1,0 +1,18 @@
+{{Backlink|Useful Tools|all tools}}
+<div id="strata-grid" class="strata-grid-tool">
+    Explore the Compute Strata grids, node bonuses, progress costs, complexities, and cumulative stat bonuses.
+
+    <div class="strata-grid-controls">
+        <label class="strata-grid-field" for="strata">Current Strata
+            <select id="strata"></select>
+        </label>
+        <label class="strata-grid-field" for="iteration">Current Iteration
+            <select id="iteration"></select>
+        </label>
+        <div id="stat-summary" class="stat-summary"></div>
+    </div>
+
+    <h2 id="grid-title">Compute Strata</h2>
+    <div id="grid" class="grid"></div>
+</div>
+{{DISPLAYTITLE:Strata Grid Explorer}}
