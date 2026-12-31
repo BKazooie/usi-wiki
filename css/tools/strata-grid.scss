@@ -22,6 +22,16 @@
         box-sizing: border-box;
     }
 
+    .strata-grid-intro {
+        margin-bottom: 12px;
+    }
+
+    #strata-grid-fields {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px 20px;
+    }
+
     .strata-grid-controls {
         display: flex;
         align-items: flex-end;

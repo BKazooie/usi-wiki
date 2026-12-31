@@ -406,8 +406,30 @@ function renderStatSummary(strataNumber, iterationNumber) {
    DROPDOWN INITIALIZATION
    ========================================= */
 
-var strataSelect = root.querySelector("#strata");
-var iterationSelect = root.querySelector("#iteration");
+var controlsContainer = root.querySelector("#strata-grid-fields");
+
+function createDropdownField(id, labelText) {
+    var field = document.createElement("div");
+    field.className = "strata-grid-field";
+
+    var label = document.createElement("label");
+    label.setAttribute("for", id);
+    label.textContent = labelText;
+
+    var select = document.createElement("select");
+    select.id = id;
+
+    field.appendChild(label);
+    field.appendChild(select);
+    controlsContainer.appendChild(field);
+
+    return select;
+}
+
+var strataSelect = root.querySelector("#strata") ||
+    createDropdownField("strata", "Current Strata");
+var iterationSelect = root.querySelector("#iteration") ||
+    createDropdownField("iteration", "Current Iteration");
 
 
 function populateStrata() {
