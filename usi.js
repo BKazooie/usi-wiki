@@ -183,6 +183,11 @@ function init() {
   if (spliceOptimizer) {
     initSpliceOptimizer();
   }
+  
+  const strataGrid = document.getElementById("strata-grid");
+  if (strataGrid) {
+    initStrataGrid();
+  }
 
   // collapsible cores
   const cores = document.getElementsByClassName("core-name");
